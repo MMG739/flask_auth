@@ -1,0 +1,81 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Flask instance folder (contains secrets/config)
+instance/
+
+# Logs and runtime files
+*.log
+logs/
+celerybeat-schedule
+
+# Coverage and test reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+pytest_cache/
+.pytest_cache/
+
+# Type checking / lint caches
+.mypy_cache/
+.pytype/
+ruff_cache/
+
+# IDE/editor configs
+.vscode/
+.idea/
+*.swp
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Local databases
+*.sqlite3
+*.db
+
+# Node tooling (if used for assets)
+node_modules/
+
+# Optional: source maps in static
+static/**/*.map
